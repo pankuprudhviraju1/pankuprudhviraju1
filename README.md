@@ -1,42 +1,57 @@
-<div align="center">
+<p align="center"><img src="assets/profile-header.png" width="100%" alt="Prudhvi Raju Panku · Software Engineer · Applied AI, backend systems and full-stack development"></p>
 
-# Prudhvi Raju Panku
+<p align="center">
+  <strong><a href="https://prudhvirajupanku.lovable.app/">Portfolio</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://www.linkedin.com/in/p-prudhvi-raju/">LinkedIn</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://folio-rag-prudhvi.vercel.app/">Try AskFolio ↗</a></strong> &nbsp; · &nbsp;
+  <a href="https://github.com/pankuprudhviraju1?tab=repositories">Repositories</a>
+</p>
 
-### Software engineer building reliable AI, backend, and full-stack products
+I'm **Prudhvi Raju Panku**, a software engineer in **Bengaluru, India**. I build document search tools in Python, concurrent services in Go, and interfaces in TypeScript. During my internship at Siemens Healthineers, I built a cloud testing tool that helped the team cut manual testing effort by **40%**.
 
-I turn ambiguous product ideas into working systems with clear architecture, practical safeguards, and documentation that another engineer can run.
+**Open to backend, applied AI and full-stack roles.** [Get in touch on LinkedIn](https://www.linkedin.com/in/p-prudhvi-raju/).
 
-[Portfolio](https://prudhvirajupanku.lovable.app/) · [LinkedIn](https://www.linkedin.com/in/p-prudhvi-raju/) · [Repositories](https://github.com/pankuprudhviraju1?tab=repositories)
+## Featured project · [AskFolio](https://github.com/pankuprudhviraju1/AskFolio)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+**Can you check an AI answer against the original page?** In the [live demo](https://folio-rag-prudhvi.vercel.app/), ask *“What is the daily meal allowance for travel?”* Open the citation to find **$65 on page 2** of the sample handbook. Then ask about pet insurance to see how the reader handles a question the document cannot answer.
 
-</div>
+I compared three ways to retrieve passages. Reranking found the right passage in the top five for **59 of 60 synthetic questions**, up from 57 with vector search. It added about **45 ms** to p95 retrieval latency.
 
-## Selected engineering work
+[Compare the results](https://github.com/pankuprudhviraju1/AskFolio/blob/main/evaluation/README.md) · [See a highlighted citation](https://github.com/pankuprudhviraju1/AskFolio/blob/main/docs/citation.png) · [Explore the API](https://folio-rag-prudhvi.vercel.app/docs)
 
-| Project | What it demonstrates | Stack |
+## Backend systems and automation
+
+| Project | Engineering decision | See it in the code |
 | --- | --- | --- |
-| [ProofPlate](https://github.com/pankuprudhviraju1/proofplate-kitchen-safety-intelligence) | Explainable, evidence-backed kitchen-safety product concept with an accessible, responsive experience | Next.js · TypeScript · Cloudflare |
-| [SignBridge AI](https://github.com/pankuprudhviraju1/signbridge-ai) | End-to-end sign-language detection workflow: data capture, validation, transfer learning, export, and webcam inference | Python · TensorFlow · OpenCV |
-| [Nuvriq UEM](https://github.com/pankuprudhviraju1/nuvriq-uem) | Concurrent device registration, heartbeat processing, inactive-device detection, and fleet-health reporting | Go · PostgreSQL · Docker |
-| [Coinwise](https://github.com/pankuprudhviraju1/coinwise-digital-alpha) | Full-stack transaction search, spending analytics, rewards, and transactional redemption | FastAPI · React · PostgreSQL |
-| [CareFlow HMS](https://github.com/pankuprudhviraju1/careflow-hms) | Hospital workflows with validation, audit trails, secure sessions, and a safety-bounded care navigator | Django · Python · SQL |
-| [SocialSphere](https://github.com/pankuprudhviraju1/socialsphere) | Deterministic feed ranking, social-graph operations, optimistic UI, and a dependency-free REST API | Node.js · JavaScript · CI |
+| **[AgentRelay](https://github.com/pankuprudhviraju1/AgentRelay)** | Pause an AI workflow for approval, verify the reviewer’s role and resume at the next step. | [TypeScript approval handler](https://github.com/pankuprudhviraju1/AgentRelay/blob/main/functions/approveStep.ts) |
+| **[HookOnce](https://github.com/pankuprudhviraju1/HookOnce)** | Count a webhook once even when 20 copies arrive concurrently. PostgreSQL handles deduplication inside the transaction. | [Go concurrency test](https://github.com/pankuprudhviraju1/HookOnce/blob/main/internal/ingest/service_test.go) |
+| **[IncidentIQ](https://github.com/pankuprudhviraju1/IncidentIQ)** | Queue failure signals in Redis and group repeated alerts from the same component within a 10-second window. | [Python worker](https://github.com/pankuprudhviraju1/IncidentIQ/blob/main/backend/app/workers/worker.py) |
+| **[BeforeYouBuy](https://github.com/pankuprudhviraju1/BeforeYouBuy)** | Compare payment options against 90 days of projected balances. Check each plan independently against a minimum reserve. | [Plan validator](https://github.com/pankuprudhviraju1/BeforeYouBuy/blob/main/code/evaluation/main.py) |
+| **[DevicePulse](https://github.com/pankuprudhviraju1/DevicePulse)** | Keep the newest device timestamp when 50 heartbeats arrive out of order. | [Go service tests](https://github.com/pankuprudhviraju1/DevicePulse/blob/main/internal/device/service_test.go) |
 
-## How I work
+## More of my work
 
-- **Build for the reviewer:** quick starts, architecture notes, explicit trade-offs, and reproducible demos.
-- **Make behavior observable:** structured errors, health checks, audit trails, tests, and clear failure boundaries.
-- **Treat trust as a feature:** validation, privacy-aware design, idempotency, access controls, and honest prototype limits.
-- **Choose technology deliberately:** simple tools for small systems; queues, caching, and durable storage when the workload earns them.
+[**HireLens**](https://github.com/pankuprudhviraju1/HireLens) turns résumé files into a searchable candidate directory. [**GestureLens**](https://github.com/pankuprudhviraju1/GestureLens) detects five hand signs on a webcam. [**BehindTheBite**](https://github.com/pankuprudhviraju1/BehindTheBite) shows diners the evidence behind a kitchen safety score.
 
-## Current focus
+<details>
+<summary><strong>Browse all 27 projects by topic</strong></summary>
 
-I am strengthening production-oriented backend and AI engineering: concurrent services, event-driven workflows, applied computer vision, and full-stack products that explain their decisions.
+**Document AI and computer vision**  
+[AskFolio](https://github.com/pankuprudhviraju1/AskFolio) · [HireLens](https://github.com/pankuprudhviraju1/HireLens) · [GestureLens](https://github.com/pankuprudhviraju1/GestureLens) · [BuiltByPrudhvi](https://github.com/pankuprudhviraju1/BuiltByPrudhvi) · [ResumeRefinery](https://github.com/pankuprudhviraju1/ResumeRefinery)
 
-> Start with the six projects above; each README includes the problem, implementation, setup, and engineering decisions.
+**Automation and decision tools**  
+[AgentRelay](https://github.com/pankuprudhviraju1/AgentRelay) · [Greenlight-AI](https://github.com/pankuprudhviraju1/Greenlight-AI) · [BeforeYouBuy](https://github.com/pankuprudhviraju1/BeforeYouBuy) · [SignalToPitch](https://github.com/pankuprudhviraju1/SignalToPitch) · [NeuralGuard](https://github.com/pankuprudhviraju1/NeuralGuard)
+
+**Backend services and APIs**  
+[HookOnce](https://github.com/pankuprudhviraju1/HookOnce) · [DevicePulse](https://github.com/pankuprudhviraju1/DevicePulse) · [IncidentIQ](https://github.com/pankuprudhviraju1/IncidentIQ) · [FlaskUsers](https://github.com/pankuprudhviraju1/FlaskUsers)
+
+**Full-stack applications**  
+[PerkVault](https://github.com/pankuprudhviraju1/PerkVault) · [CareFlow](https://github.com/pankuprudhviraju1/CareFlow) · [CampusCore](https://github.com/pankuprudhviraju1/CampusCore) · [SocialPulse](https://github.com/pankuprudhviraju1/SocialPulse) · [QuickList](https://github.com/pankuprudhviraju1/QuickList)
+
+**Interface design and data visualization**  
+[BehindTheBite](https://github.com/pankuprudhviraju1/BehindTheBite) · [Fermor-MoneyMap](https://github.com/pankuprudhviraju1/Fermor-MoneyMap) · [CampusRank](https://github.com/pankuprudhviraju1/CampusRank) · [Prism-Studio](https://github.com/pankuprudhviraju1/Prism-Studio) · [Prism-Playground](https://github.com/pankuprudhviraju1/Prism-Playground)
+
+**Portfolio and Python utilities**  
+[RoleFit-AI](https://github.com/pankuprudhviraju1/RoleFit-AI) · [PokeLookup](https://github.com/pankuprudhviraju1/PokeLookup) · [SnapQR](https://github.com/pankuprudhviraju1/SnapQR)
+
+</details>
